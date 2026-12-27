@@ -1,0 +1,12 @@
+{
+  "title": "Nicolau_2025: analysis code for Nicolau-Vera et al. (GeoMx spatial transcriptomics of human midbrain dopamine neurons)",
+  "description": "R code reproducing the GeoMx spatial transcriptomic analysis (Fig. 1F-H) of Nicolau-Vera et al., 'Alpha-synuclein and neuromelanin interplay promotes Parkinson's disease pathology', plus the low-level GeoMx QC and normalisation scripts and renv lockfile. Input data: https://doi.org/10.5281/zenodo.23390779",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Chatterton, Zac", "affiliation": "The University of Sydney", "orcid": "0000-0002-6683-1400"}
+  ],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.23390779", "relation": "isSupplementedBy", "scheme": "doi"}
+  ]
+}

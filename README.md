@@ -4,7 +4,7 @@
     - Analysis of Nanostring GeoMx (Human Whole Transcriptome Atlas) TH+ ROIs reproducing Fig. 1F-H: limma-voom differential expression of SNV vs VTA/SND (adjusted for DV200, age, sex, post-mortem delay and GeoMx collection plate), TH and SNCA expression by region, and TH-SNCA correlation by region.
     - Usage: `Rscript nicolau2025_geomx_analysis.R geomx_nicolau2025_CTR_TH_SN_VTA.rds results`
 
-Low-level GeoMx data processing (QC, normalisation) is described [here](/geomx/lowlevel/README.md).
+Low-level GeoMx data processing (QC, normalisation) is described [here](geomx/lowlevel/README.md).
 
 # Datasets
 
@@ -34,4 +34,4 @@ Low-level GeoMx data processing (QC, normalisation) is described [here](/geomx/l
 
 # License
 
-MIT — see [LICENSE](/LICENSE).
+MIT — see [LICENSE](LICENSE).
